@@ -1,0 +1,1 @@
+import{j as n,m as s}from"./index-DrtYuNN3.js";import{u as m}from"./index-CAhttZm7.js";const c=({children:t,y:i=40,delay:e=0,className:o=""})=>{const[r,a]=m({triggerOnce:!0,threshold:.12});return n.jsx(s.div,{ref:r,initial:{opacity:0,y:i},animate:a?{opacity:1,y:0}:{},transition:{duration:.7,delay:e,ease:[.25,.4,.25,1]},className:o,children:t})};export{c as R};
